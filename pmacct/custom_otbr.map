@@ -1,0 +1,22 @@
+# OpenThread Border Router Custom Fields
+# PEN 32473
+
+# ==== Adresses MAC (8 octets) ===
+name=thread_src_mac      field_type=32473:700  len=8  semantics=hex
+name=thread_dst_mac      field_type=32473:701  len=8  semantics=hex
+
+# ===== RLOC16 (2 octets) =====
+name=thread_src_rloc     field_type=32473:702  len=2  semantics=hex
+name=thread_dst_rloc     field_type=32473:703  len=2  semantics=hex
+
+# ==== Source Network and Destination Network (1 octet) ====
+# 0=OTBR , 1=Thread Network , 2=AIL , 3=Wi-FI , 4=Ethernet
+name=thread_src_net_id   field_type=32473:704  len=1  semantics=u_int
+name=thread_dst_net_id   field_type=32473:705  len=1  semantics=u_int
+
+# ==== IEEE 802.15.4 Frame Counter (8 octets) ====
+name=thread_frame_count  field_type=32473:706  len=8  semantics=u_int
+
+# ===== ICMPv6 type and ICMPv6 code (standard IANA) =====
+name=icmpv6_type   field_type=178  len=1  semantics=u_int
+name=icmpv6_code   field_type=179  len=1  semantics=u_int
